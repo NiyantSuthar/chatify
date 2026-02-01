@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* This is the modern manual way to add DaisyUI */
+@plugin "daisyui" {
+  themes:all;
+};
+
+/* Optional: You can configure themes right here */
+
+:root {
+  --fallback-p: #570df8; /* This manually sets a 'Primary' color if DaisyUI fails */
+}
